@@ -1,3 +1,4 @@
 Name: Areesha
-Role: Team Member
-Branch: feature/profile-areesha
+Roll no: 23
+Role: Contributer
+Skill: Teamwork

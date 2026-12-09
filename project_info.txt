@@ -1,4 +1,5 @@
-project title:untitled
-team members:TBD
-course:SCM Lab
-status:Draft
+
+Project Title: Untitled
+Team Members: TBD
+Course: SCM Lab
+Status: Draft

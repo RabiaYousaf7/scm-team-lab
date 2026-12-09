@@ -1,5 +1,5 @@
 
-Project Title: Untitled
+Project Title: Student Library Portal
 Team Members: TBD
 Course: SCM Lab
 Status: Conflict Practice

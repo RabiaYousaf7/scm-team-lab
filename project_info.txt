@@ -1,4 +1,7 @@
-Project Title: unititled
+
+Project Title: Untitiled
 Team Members: TBD
-Course : SCM Lab
+Course: SCM Lab
 Status: Draft
+
+

@@ -1,7 +1,6 @@
 
+
 Project Title: Untitiled
 Team Members: TBD
 Course: SCM Lab
 Status: Draft
-
-

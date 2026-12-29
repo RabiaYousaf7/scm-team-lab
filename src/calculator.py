@@ -16,3 +16,9 @@ def divide(a, b):
 
 print("Divide:", divide(10, 5))
 print("Divide by zero:", divide(10, 0))
+# Division regression tests
+assert divide(10, 2) == 5
+assert divide(9, 3) == 3
+assert divide(0, 5) == 0
+
+print("Division tests passed!")

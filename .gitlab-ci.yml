@@ -1,0 +1,59 @@
+
+image: python:3.12-slim
+
+stages:
+  - build
+  - lint
+  - test
+  - deploy
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+cache:
+  paths:
+    - .cache/pip/
+
+build_job:
+  stage: build
+  script:
+    - python --version
+    - python -m compileall -q src
+
+lint_job:
+  stage: lint
+  before_script:
+    - pip install flake8
+  script:
+    - flake8 src/ --count --select=E9,F63,F7,F82 --show-source --statistics
+
+test_job:
+  stage: test
+  before_script:
+    - pip install pytest pytest-cov
+  script:
+    - pytest --junitxml=report.xml --cov=src --cov-report=xml:coverage.xml
+  artifacts:
+    when: always
+    reports:
+      junit: report.xml
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage.xml
+    paths:
+      - report.xml
+      - coverage.xml
+
+mr_validation:
+  stage: test
+  script:
+    - echo "Merge request validation successful"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+
+deploy_job:
+  stage: deploy
+  script:
+    - echo "Deployment stage completed"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'

@@ -16,3 +16,9 @@ def divide(a, b):
 
 print("Divide:", divide(10, 5))
 print("Divide by zero:", divide(10, 0))
+# Multiplication regression tests
+assert multiply(10, 5) == 50
+assert multiply(-2, 3) == -6
+assert multiply(0, 5) == 0
+
+print("Multiplication tests passed!")

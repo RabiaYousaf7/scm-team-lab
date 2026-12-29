@@ -1,7 +1,7 @@
 # SCM Team Lab
 
 ## About
-This repository is for our SCM Team Lab. We use GitLab to manage issues, branches, labels, milestones and merge requests.
+This repository helps our team practice GitLab collaboration, manage issues and branches, review code, run tests, and organize project work.
 
 ## Team Members
 - Rabia Yousaf (GitHub: RabiaYousaf7) - Maintainer
@@ -16,4 +16,4 @@ This repository is for our SCM Team Lab. We use GitLab to manage issues, branche
 ## How We Work
 1. Every task is an issue with an assignee.
 2. Every change is made on its own branch.
-3. Every change is reviewed in a pull request before it is merged.
+3. Every change is reviewed in a merge request before it is merged.

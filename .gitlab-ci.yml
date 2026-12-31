@@ -1,0 +1,28 @@
+image: python:3.12-slim
+
+stages:
+  - build
+  - test
+  - deploy
+
+build_app:
+  stage: build
+  script:
+    - python -m pip install -r requirements.txt
+
+unit_tests:
+  stage: test
+  script:
+    - pytest
+
+deploy_pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp report.html public/index.html
+  pages: true
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'

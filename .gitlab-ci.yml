@@ -1,0 +1,13 @@
+stages:
+  - deploy
+
+deploy_pages:
+  stage: deploy
+  script:
+    - test -s public/index.html
+  pages: true
+  environment:
+    name: production
+    url: $CI_PAGES_URL
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
